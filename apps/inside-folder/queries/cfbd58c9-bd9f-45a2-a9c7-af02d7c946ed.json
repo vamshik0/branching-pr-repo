@@ -1,0 +1,18 @@
+{
+  "id": "cfbd58c9-bd9f-45a2-a9c7-af02d7c946ed",
+  "name": "workflows1",
+  "options": {
+    "transformationLanguage": "javascript",
+    "enableTransformation": false,
+    "params": [
+      {
+        "key": "",
+        "value": ""
+      }
+    ]
+  },
+  "dataSourceId": "996aed3d-2d1d-4ff6-9365-704ae4df28b5",
+  "appVersionId": "5f3adf4e-dcbf-476b-a60b-caa60fb06149",
+  "kind": "workflows",
+  "dataSourceType": "static"
+}
