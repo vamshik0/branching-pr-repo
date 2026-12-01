@@ -1,0 +1,13 @@
+{
+  "id": "5208e407-d63d-4e0e-8f30-2a9d47ebfb0c",
+  "name": "tooljetdb1",
+  "options": {
+    "operation": "",
+    "transformationLanguage": "javascript",
+    "enableTransformation": false
+  },
+  "dataSourceId": "f63f5d47-9c58-4f43-bca3-c439fc34179d",
+  "appVersionId": "5f3adf4e-dcbf-476b-a60b-caa60fb06149",
+  "kind": "tooljetdb",
+  "dataSourceType": "static"
+}
