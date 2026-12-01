@@ -40,7 +40,7 @@
       "retry_network_errors": true,
       "scopes": "read, write",
       "ssl_certificate": "none",
-      "url": "https://fake-json-api.mock.beeceptor.com/companies",
+      "url": "https://fake-json-api.mock.beeceptor.com/companie",
       "username": ""
     },
     "production": {
