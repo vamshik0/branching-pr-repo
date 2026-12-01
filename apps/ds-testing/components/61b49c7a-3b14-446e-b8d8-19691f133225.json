@@ -34,6 +34,9 @@
     },
     "showClearBtn": {
       "value": "{{false}}"
+    },
+    "legacyInputSize": {
+      "value": "{{true}}"
     }
   },
   "general": {},
@@ -126,7 +129,7 @@
     {
       "id": "d6a7209f-5b1e-486e-ab8f-12fe3e4e37f2",
       "type": "desktop",
-      "top": 40,
+      "top": 50,
       "left": 3,
       "width": 37,
       "height": 40,
