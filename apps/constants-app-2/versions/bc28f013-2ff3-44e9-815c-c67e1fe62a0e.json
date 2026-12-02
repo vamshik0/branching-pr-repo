@@ -20,14 +20,14 @@
   },
   "showViewerNavigation": true,
   "homePageId": "f6d2c01d-2fd6-47e0-ba19-f68113c7fdac",
-  "versionType": "version",
+  "versionType": "branch",
   "appId": "bc28f013-2ff3-44e9-815c-c67e1fe62a0e",
   "promotedFrom": null,
-  "status": "PUBLISHED",
-  "description": "Version v2 created",
+  "status": "DRAFT",
+  "description": null,
   "publishedAt": null,
   "releasedAt": null,
   "isStub": false,
-  "sourceTag": "v2",
+  "sourceTag": null,
   "workflowEnabled": false
 }
