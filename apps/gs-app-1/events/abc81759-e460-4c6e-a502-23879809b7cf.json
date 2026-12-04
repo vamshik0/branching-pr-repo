@@ -1,0 +1,14 @@
+{
+  "id": "abc81759-e460-4c6e-a502-23879809b7cf",
+  "name": "onDataQuerySuccess",
+  "index": 0,
+  "event": {
+    "eventId": "onDataQuerySuccess",
+    "message": "gs",
+    "actionId": "show-alert",
+    "alertType": "info"
+  },
+  "sourceId": "e36162b1-358d-49da-bf7e-1051862298be",
+  "target": "data_query",
+  "appVersionId": "95f2e3e7-fbb5-45e4-98f3-f04086279aeb"
+}
