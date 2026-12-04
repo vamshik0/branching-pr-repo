@@ -1,0 +1,16 @@
+{
+  "id": "7853d20d-9b70-418d-94aa-838666fef6fc",
+  "kind": "restapi",
+  "options": {
+    "development": {
+      "url": "https://example.com"
+    },
+    "production": {
+      "url": "https://example.com"
+    },
+    "staging": {
+      "url": "https://example.com"
+    }
+  },
+  "type": "default"
+}
