@@ -6,7 +6,7 @@
       "url": "https://jsonplaceholder.typicode.com"
     },
     "production": {
-      "url": "https://jsonplaceholder.typicode.com/?w=96"
+      "url": "https://jsonplaceholder.typicode.com/?g=527"
     },
     "staging": {
       "url": "https://jsonplaceholder.typicode.com"
