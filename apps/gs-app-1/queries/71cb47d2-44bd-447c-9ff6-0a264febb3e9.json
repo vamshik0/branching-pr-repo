@@ -1,0 +1,12 @@
+{
+  "id": "71cb47d2-44bd-447c-9ff6-0a264febb3e9",
+  "name": "gsR644818",
+  "options": {
+    "method": "get",
+    "url": "/todos/5"
+  },
+  "dataSourceId": "ce9ccc53-2274-4cda-a39d-07be7f9e8764",
+  "appVersionId": "95f2e3e7-fbb5-45e4-98f3-f04086279aeb",
+  "kind": "restapi",
+  "dataSourceType": "default"
+}
