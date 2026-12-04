@@ -1,0 +1,12 @@
+{
+  "id": "a41d84b0-1dea-4f7f-bb3d-57144ceec699",
+  "name": "gsW96075",
+  "options": {
+    "method": "get",
+    "url": "/todos/19"
+  },
+  "dataSourceId": "ce9ccc53-2274-4cda-a39d-07be7f9e8764",
+  "appVersionId": "95f2e3e7-fbb5-45e4-98f3-f04086279aeb",
+  "kind": "restapi",
+  "dataSourceType": "default"
+}
