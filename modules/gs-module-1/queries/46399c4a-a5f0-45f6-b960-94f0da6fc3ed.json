@@ -1,0 +1,12 @@
+{
+  "id": "46399c4a-a5f0-45f6-b960-94f0da6fc3ed",
+  "name": "gsG55355",
+  "options": {
+    "method": "get",
+    "url": "/todos/3"
+  },
+  "dataSourceId": "ce9ccc53-2274-4cda-a39d-07be7f9e8764",
+  "appVersionId": "7e57f604-0b08-438b-934c-bf363508ab21",
+  "kind": "restapi",
+  "dataSourceType": "default"
+}
