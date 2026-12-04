@@ -1,0 +1,12 @@
+{
+  "id": "c133a0f4-651e-4270-8af5-6217ccc8d819",
+  "name": "gsW89500",
+  "options": {
+    "method": "get",
+    "url": "/todos/19"
+  },
+  "dataSourceId": "ce9ccc53-2274-4cda-a39d-07be7f9e8764",
+  "appVersionId": "7e57f604-0b08-438b-934c-bf363508ab21",
+  "kind": "restapi",
+  "dataSourceType": "default"
+}

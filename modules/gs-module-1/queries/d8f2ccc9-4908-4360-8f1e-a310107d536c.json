@@ -1,0 +1,12 @@
+{
+  "id": "d8f2ccc9-4908-4360-8f1e-a310107d536c",
+  "name": "gsW92126",
+  "options": {
+    "method": "get",
+    "url": "/todos/19"
+  },
+  "dataSourceId": "ce9ccc53-2274-4cda-a39d-07be7f9e8764",
+  "appVersionId": "7e57f604-0b08-438b-934c-bf363508ab21",
+  "kind": "restapi",
+  "dataSourceType": "default"
+}
