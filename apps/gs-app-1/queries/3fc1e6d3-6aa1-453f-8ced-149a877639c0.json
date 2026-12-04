@@ -1,0 +1,12 @@
+{
+  "id": "3fc1e6d3-6aa1-453f-8ced-149a877639c0",
+  "name": "gsG54217",
+  "options": {
+    "method": "get",
+    "url": "/todos/3"
+  },
+  "dataSourceId": "ce9ccc53-2274-4cda-a39d-07be7f9e8764",
+  "appVersionId": "95f2e3e7-fbb5-45e4-98f3-f04086279aeb",
+  "kind": "restapi",
+  "dataSourceType": "default"
+}
