@@ -1,0 +1,12 @@
+{
+  "id": "113b6c91-a659-4519-aa91-9337d3dd7f9d",
+  "name": "gsW80349",
+  "options": {
+    "method": "get",
+    "url": "/todos/19"
+  },
+  "dataSourceId": "ce9ccc53-2274-4cda-a39d-07be7f9e8764",
+  "appVersionId": "7e57f604-0b08-438b-934c-bf363508ab21",
+  "kind": "restapi",
+  "dataSourceType": "default"
+}
