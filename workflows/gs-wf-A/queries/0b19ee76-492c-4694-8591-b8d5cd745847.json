@@ -1,0 +1,12 @@
+{
+  "id": "0b19ee76-492c-4694-8591-b8d5cd745847",
+  "name": "gsW96220",
+  "options": {
+    "method": "get",
+    "url": "/todos/19"
+  },
+  "dataSourceId": "ce9ccc53-2274-4cda-a39d-07be7f9e8764",
+  "appVersionId": "28bb15d0-fa74-41ed-ac2a-640873dfe295",
+  "kind": "restapi",
+  "dataSourceType": "default"
+}

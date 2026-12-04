@@ -1,0 +1,12 @@
+{
+  "id": "c6a41963-bbdb-4c7c-a7b0-8a26437e004e",
+  "name": "gsW86907",
+  "options": {
+    "method": "get",
+    "url": "/todos/19"
+  },
+  "dataSourceId": "ce9ccc53-2274-4cda-a39d-07be7f9e8764",
+  "appVersionId": "28bb15d0-fa74-41ed-ac2a-640873dfe295",
+  "kind": "restapi",
+  "dataSourceType": "default"
+}
