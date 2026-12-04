@@ -1,0 +1,12 @@
+{
+  "id": "ba039966-3c69-4ce3-82cf-70bd2f86a800",
+  "name": "gsHdr2",
+  "options": {
+    "method": "get",
+    "url": "/todos/2"
+  },
+  "dataSourceId": "ce9ccc53-2274-4cda-a39d-07be7f9e8764",
+  "appVersionId": "95f2e3e7-fbb5-45e4-98f3-f04086279aeb",
+  "kind": "restapi",
+  "dataSourceType": "default"
+}
