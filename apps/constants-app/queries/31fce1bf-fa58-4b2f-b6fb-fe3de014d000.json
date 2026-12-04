@@ -1,0 +1,12 @@
+{
+  "id": "31fce1bf-fa58-4b2f-b6fb-fe3de014d000",
+  "name": "gsTmM957614",
+  "options": {
+    "method": "get",
+    "url": "/m"
+  },
+  "dataSourceId": "25941bd4-4bac-45d5-b796-366642f11ec7",
+  "appVersionId": "387788cb-a9ff-4574-bff8-156b22eda5ff",
+  "kind": "restapi",
+  "dataSourceType": "default"
+}
