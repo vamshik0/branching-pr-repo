@@ -1,0 +1,12 @@
+{
+  "id": "ea17ad52-96c4-4f31-9c95-7bc5e857aac7",
+  "name": "gsF140672",
+  "options": {
+    "method": "get",
+    "url": "/f1"
+  },
+  "dataSourceId": "25941bd4-4bac-45d5-b796-366642f11ec7",
+  "appVersionId": "387788cb-a9ff-4574-bff8-156b22eda5ff",
+  "kind": "restapi",
+  "dataSourceType": "default"
+}
