@@ -1,0 +1,12 @@
+{
+  "id": "35f81c38-5a02-4a6d-90f0-bb2bc2de27a7",
+  "name": "gsM331162",
+  "options": {
+    "method": "get",
+    "url": "/todos/11"
+  },
+  "dataSourceId": "ce9ccc53-2274-4cda-a39d-07be7f9e8764",
+  "appVersionId": "95f2e3e7-fbb5-45e4-98f3-f04086279aeb",
+  "kind": "restapi",
+  "dataSourceType": "default"
+}
