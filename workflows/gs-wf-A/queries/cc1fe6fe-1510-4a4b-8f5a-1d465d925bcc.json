@@ -1,0 +1,12 @@
+{
+  "id": "cc1fe6fe-1510-4a4b-8f5a-1d465d925bcc",
+  "name": "gsG54038",
+  "options": {
+    "method": "get",
+    "url": "/todos/3"
+  },
+  "dataSourceId": "ce9ccc53-2274-4cda-a39d-07be7f9e8764",
+  "appVersionId": "28bb15d0-fa74-41ed-ac2a-640873dfe295",
+  "kind": "restapi",
+  "dataSourceType": "default"
+}
