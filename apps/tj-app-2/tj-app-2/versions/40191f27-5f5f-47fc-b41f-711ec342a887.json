@@ -21,7 +21,7 @@
   },
   "showViewerNavigation": true,
   "homePageId": "6a59d2d0-e5ed-4fb8-bdba-336ec0c84838",
-  "versionType": "version",
+  "versionType": "branch",
   "appId": "b97b8432-f00f-43a2-b9f6-a3fb227312b0",
   "promotedFrom": null,
   "status": "DRAFT",
@@ -30,5 +30,5 @@
   "releasedAt": null,
   "isStub": false,
   "sourceTag": null,
-  "isSynced": true
+  "workflowEnabled": false
 }
