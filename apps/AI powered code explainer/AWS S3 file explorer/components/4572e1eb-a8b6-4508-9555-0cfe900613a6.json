@@ -35,7 +35,9 @@
     "disabledState": {
       "value": "{{false}}"
     },
-    "label": ""
+    "label": {
+      "value": ""
+    }
   },
   "general": {},
   "styles": {

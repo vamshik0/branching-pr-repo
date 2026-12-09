@@ -6,7 +6,10 @@
     "transformationLanguage": "javascript",
     "enableTransformation": false,
     "operation": "list_buckets",
-    "runOnPageLoad": true
+    "runOnPageLoad": true,
+    "showSuccessNotification": true,
+    "successMessage": "getBuckets success",
+    "notificationDuration": "3"
   },
   "dataSourceId": "ac30704f-8da8-4114-8761-3387cd2dc51c",
   "appVersionId": "8c128977-3ecf-4aaf-907b-09154ba07067",
