@@ -13,7 +13,12 @@
     "retry_network_errors": null,
     "transformationLanguage": "javascript",
     "enableTransformation": false,
-    "runOnPageLoad": true
+    "runOnPageLoad": true,
+    "parameters": [
+      {
+        "name": "p503"
+      }
+    ]
   },
   "dataSourceId": "5ad583ce-4bbf-42ac-9f75-f8e48e93ee92",
   "appVersionId": "40191f27-5f5f-47fc-b41f-711ec342a887",

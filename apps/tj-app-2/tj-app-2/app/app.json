@@ -1,13 +1,12 @@
 {
   "id": "b97b8432-f00f-43a2-b9f6-a3fb227312b0",
-  "name": "tj-app-2",
   "type": "front-end",
-  "slug": "a09a22ec-b921-476a-9a76-941de67db7ab",
+  "slug": "aa22b88d-a887-41c0-bf96-352cb3117b14",
   "isPublic": false,
   "isMaintenanceOn": false,
   "__loaded": true,
   "aiGenerationMetadata": null,
   "appBuilderMode": "visual",
   "icon": "archive",
-  "tooljetVersion": "3.21.61-beta-ee"
+  "tooljetVersion": "3.21.101-ee-lts"
 }
