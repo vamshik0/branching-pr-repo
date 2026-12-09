@@ -15,7 +15,7 @@
     "enableTransformation": false,
     "runOnPageLoad": true
   },
-  "dataSourceId": "5ad583ce-4bbf-42ac-9f75-f8e48e93ee92",
+  "dataSourceId": "c5a9baa0-0a01-4970-90ba-18c731af7dd6",
   "appVersionId": "5f3adf4e-dcbf-476b-a60b-caa60fb06149",
   "kind": "restapi",
   "dataSourceType": "static"
