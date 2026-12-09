@@ -1,12 +1,12 @@
 {
   "id": "7297591c-dc62-42ca-9dcd-6c74ca6976d8",
   "type": "front-end",
-  "slug": "a3abb9cc-09b8-4ad1-9082-917ba39b8635",
+  "slug": "7075fd17-2502-47fb-9042-839472fe57e3",
   "isPublic": true,
   "isMaintenanceOn": false,
   "__loaded": true,
   "aiGenerationMetadata": null,
   "appBuilderMode": "visual",
   "icon": "server",
-  "tooljetVersion": "3.21.74-beta-ee"
+  "tooljetVersion": "3.21.101-ee-lts"
 }
