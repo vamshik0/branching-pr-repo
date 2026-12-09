@@ -6,7 +6,7 @@
   "parent": null,
   "properties": {
     "text": {
-      "value": "New-app"
+      "value": "New-app-new-change"
     },
     "visibility": {
       "value": "{{true}}"
@@ -79,6 +79,9 @@
     },
     "type": {
       "value": "primary"
+    },
+    "cssClass": {
+      "value": ""
     }
   },
   "generalStyles": {},
