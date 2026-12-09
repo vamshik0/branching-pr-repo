@@ -13,7 +13,7 @@
   "pageSettings": {},
   "showViewerNavigation": true,
   "homePageId": "0963b3ba-0a0a-4fe0-803a-f3f993a9ca69",
-  "versionType": "branch",
+  "versionType": "version",
   "appId": "4d3ec0b0-0870-4719-98b8-9b1e6af6f2b8",
   "promotedFrom": null,
   "status": "DRAFT",
@@ -21,6 +21,6 @@
   "publishedAt": null,
   "releasedAt": null,
   "isStub": false,
-  "remoteUpdatedAt": null,
-  "sourceTag": null
+  "sourceTag": null,
+  "workflowEnabled": false
 }
