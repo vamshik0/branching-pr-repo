@@ -35,11 +35,16 @@
         "targetPosition": "left",
         "deletable": false,
         "position": {
-          "x": 700,
+          "x": 702,
           "y": 250
         },
         "width": 206,
-        "height": 40
+        "height": 40,
+        "selected": true,
+        "positionAbsolute": {
+          "x": 702,
+          "y": 250
+        }
       },
       {
         "id": "fe7b132b-bb47-4718-99bf-50c1c5319862",
@@ -116,7 +121,7 @@
   },
   "showViewerNavigation": true,
   "homePageId": "53b1c837-0f2b-4120-a42b-2133248f0c5a",
-  "versionType": "branch",
+  "versionType": "version",
   "appId": "dd8315e2-f21a-43a5-960e-051dcc485f38",
   "promotedFrom": null,
   "status": "DRAFT",
@@ -125,6 +130,5 @@
   "releasedAt": null,
   "isStub": false,
   "sourceTag": null,
-  "workflowEnabled": true,
-  "isSynced": true
+  "workflowEnabled": true
 }
