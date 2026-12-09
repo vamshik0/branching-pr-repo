@@ -1,0 +1,123 @@
+{
+  "id": "c8b2aaf6-971f-4d38-9d95-9cb4a8a06494",
+  "definition": {
+    "nodes": [
+      {
+        "id": "823ee0eb-0f87-48c3-a6d4-64f2fe0fafdc",
+        "data": {
+          "nodeType": "start",
+          "label": "Start trigger"
+        },
+        "position": {
+          "x": 100,
+          "y": 250
+        },
+        "type": "input",
+        "sourcePosition": "right",
+        "deletable": false,
+        "width": 206,
+        "height": 43
+      },
+      {
+        "id": "8d78d903-e8c8-4675-9939-bd2543f9d16b",
+        "type": "query",
+        "sourcePosition": "right",
+        "targetPosition": "left",
+        "draggable": true,
+        "data": {
+          "idOnDefinition": "a03c2bf4-5dfb-42dd-9eaf-ccc6f09f1efe",
+          "kind": "restapi",
+          "options": {}
+        },
+        "position": {
+          "x": 451,
+          "y": 165
+        },
+        "deletable": false,
+        "width": 206,
+        "height": 40
+      },
+      {
+        "id": "cb26cf54-8bc2-4dfc-9800-64dc57483719",
+        "data": {
+          "nodeType": "response",
+          "label": "Response",
+          "code": "// Use this section to define the expected API response\n\nreturn ({})",
+          "statusCode": {
+            "fxActive": false,
+            "value": "200"
+          },
+          "nodeName": "response1"
+        },
+        "position": {
+          "x": 785,
+          "y": 340
+        },
+        "type": "output",
+        "sourcePosition": "right",
+        "targetPosition": "left",
+        "deletable": false
+      }
+    ],
+    "edges": [
+      {
+        "id": "39fd0021-308d-4463-b326-ca5af4689f91",
+        "source": "823ee0eb-0f87-48c3-a6d4-64f2fe0fafdc",
+        "target": "8d78d903-e8c8-4675-9939-bd2543f9d16b",
+        "sourceHandle": null,
+        "targetHandle": null,
+        "type": "custom"
+      },
+      {
+        "id": "0906c031-785a-4a1c-aaa3-3a029668ec63",
+        "source": "8d78d903-e8c8-4675-9939-bd2543f9d16b",
+        "target": "cb26cf54-8bc2-4dfc-9800-64dc57483719",
+        "sourceHandle": "success",
+        "targetHandle": null,
+        "type": "custom"
+      }
+    ],
+    "queries": [
+      {
+        "idOnDefinition": "a03c2bf4-5dfb-42dd-9eaf-ccc6f09f1efe",
+        "id": "ffb59510-fca9-4d12-88af-83790ba5ad6b"
+      }
+    ],
+    "webhookParams": [],
+    "defaultParams": "{}",
+    "dependencies": {
+      "javascript": {
+        "dependencies": {}
+      },
+      "python": {
+        "dependencies": ""
+      }
+    },
+    "setupScript": {
+      "javascript": "// lodash\n// const _ = require('lodash');\n",
+      "python": "# pandas\n# import pandas as pd\n# numpy\n# import numpy as np\n# requests\n# import requests\n"
+    }
+  },
+  "globalSettings": {
+    "appInMaintenance": false,
+    "canvasMaxWidth": 100,
+    "canvasMaxWidthType": "%",
+    "canvasMaxHeight": 2400,
+    "canvasBackgroundColor": "var(--cc-appBackground-surface)",
+    "backgroundFxQuery": "",
+    "appMode": "light"
+  },
+  "pageSettings": null,
+  "showViewerNavigation": true,
+  "homePageId": "5fbb8430-e1c1-47f7-ac6b-09c158dab150",
+  "versionType": "version",
+  "appId": "922c753b-eb4a-4e45-9155-cc9a1f08d6a6",
+  "promotedFrom": null,
+  "status": "DRAFT",
+  "description": null,
+  "publishedAt": null,
+  "releasedAt": null,
+  "isStub": false,
+  "sourceTag": null,
+  "workflowEnabled": null
+}

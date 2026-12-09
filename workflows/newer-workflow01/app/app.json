@@ -1,0 +1,11 @@
+{
+  "id": "922c753b-eb4a-4e45-9155-cc9a1f08d6a6",
+  "type": "workflow",
+  "slug": "af2cc7d0-3abb-44d5-a9bf-1b75695eb5ac",
+  "isPublic": false,
+  "__loaded": true,
+  "aiGenerationMetadata": null,
+  "appBuilderMode": "visual",
+  "icon": "shield",
+  "tooljetVersion": "3.21.101-ee-lts"
+}
