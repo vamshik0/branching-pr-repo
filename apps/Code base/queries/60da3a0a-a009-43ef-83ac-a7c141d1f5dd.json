@@ -1,0 +1,12 @@
+{
+  "id": "60da3a0a-a009-43ef-83ac-a7c141d1f5dd",
+  "name": "runjs2",
+  "options": {
+    "code": "",
+    "parameters": []
+  },
+  "dataSourceId": "f8eee74e-0d8a-40fe-b365-4a9a5be722f6",
+  "appVersionId": "694e3257-aeaf-4fbf-b391-18df0772aa63",
+  "kind": "runjs",
+  "dataSourceType": "static"
+}
