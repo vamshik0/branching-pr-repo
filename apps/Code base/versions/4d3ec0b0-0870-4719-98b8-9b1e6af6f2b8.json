@@ -1,5 +1,5 @@
 {
-  "id": "694e3257-aeaf-4fbf-b391-18df0772aa63",
+  "id": "4d3ec0b0-0870-4719-98b8-9b1e6af6f2b8",
   "definition": {},
   "globalSettings": {
     "appInMaintenance": false,
@@ -17,7 +17,7 @@
   "appId": "4d3ec0b0-0870-4719-98b8-9b1e6af6f2b8",
   "promotedFrom": null,
   "status": "DRAFT",
-  "description": null,
+  "description": "Latest commit to main will appear here",
   "publishedAt": null,
   "releasedAt": null,
   "isStub": false,
