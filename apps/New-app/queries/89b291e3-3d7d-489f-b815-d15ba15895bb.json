@@ -2,7 +2,7 @@
   "id": "89b291e3-3d7d-489f-b815-d15ba15895bb",
   "name": "runjs1",
   "options": {
-    "code": "",
+    "code": "return 'retest-303';",
     "parameters": []
   },
   "dataSourceId": "f8eee74e-0d8a-40fe-b365-4a9a5be722f6",
