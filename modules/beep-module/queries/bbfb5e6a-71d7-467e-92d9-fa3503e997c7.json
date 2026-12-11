@@ -6,7 +6,7 @@
     "transformationLanguage": "javascript",
     "enableTransformation": false,
     "query": "select * from products",
-    "runOnPageLoad": true
+    "runOnPageLoad": false
   },
   "dataSourceId": "1ee0902f-0bb7-4ac3-8527-789eb2ddf842",
   "appVersionId": "2df343be-d17f-425e-8d97-8fd613f3db18",

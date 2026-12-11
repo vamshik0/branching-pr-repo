@@ -1,12 +1,12 @@
 {
   "id": "ba29d2a8-2260-4fb0-b6d7-7ac75ab9492a",
   "type": "module",
-  "slug": "cac80346-af70-4a99-b76c-2af7770b78d5",
+  "slug": "a69407a4-e562-4f69-a934-84a45a8ad448",
   "isPublic": false,
   "isMaintenanceOn": false,
   "__loaded": true,
   "aiGenerationMetadata": null,
   "appBuilderMode": "visual",
   "icon": "draghandle",
-  "tooljetVersion": "3.21.101-ee-lts"
+  "tooljetVersion": "3.21.92-beta-ee"
 }
