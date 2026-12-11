@@ -1,0 +1,12 @@
+{
+  "id": "5c508b49-3ac3-4871-8324-0419c9af35fe",
+  "type": "front-end",
+  "slug": "claude-test-app-1-r559",
+  "isPublic": false,
+  "isMaintenanceOn": false,
+  "__loaded": true,
+  "aiGenerationMetadata": null,
+  "appBuilderMode": "visual",
+  "icon": "archive",
+  "tooljetVersion": "3.21.101-ee-lts"
+}

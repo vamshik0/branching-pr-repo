@@ -1,0 +1,9 @@
+{
+  "id": "0002d7db-4ba8-4c56-9e93-9bbce6863495",
+  "name": "l1TeammateQ1",
+  "options": {},
+  "dataSourceId": "781e93ac-c9f9-4c2b-a82f-ecd845fa07ad",
+  "appVersionId": "fc6229ab-41fe-4956-ae44-5443e46f02a9",
+  "kind": "Presto",
+  "dataSourceType": "default"
+}
