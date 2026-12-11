@@ -21,6 +21,7 @@
       "connection_type": "manual",
       "database": "sample_db",
       "host": "9.234.17.31",
+      "password": "{{constants.password}}",
       "port": 5432,
       "ssh_auth_type": "private_key",
       "ssh_enabled": "disabled",
