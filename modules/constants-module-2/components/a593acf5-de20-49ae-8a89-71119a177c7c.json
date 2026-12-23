@@ -84,11 +84,7 @@
       "value": "primary"
     }
   },
-  "generalStyles": {
-    "boxShadow": {
-      "value": "0px 0px 0px 0px #00000040"
-    }
-  },
+  "generalStyles": {},
   "displayPreferences": {
     "showOnDesktop": {
       "value": "{{true}}"
@@ -108,6 +104,8 @@
       "height": 40,
       "widthPx": null,
       "fillWidth": null,
+      "grow": null,
+      "minWidthPx": null,
       "componentId": "a593acf5-de20-49ae-8a89-71119a177c7c",
       "dimensionUnit": "count"
     },
@@ -120,6 +118,8 @@
       "height": 40,
       "widthPx": null,
       "fillWidth": null,
+      "grow": null,
+      "minWidthPx": null,
       "componentId": "a593acf5-de20-49ae-8a89-71119a177c7c",
       "dimensionUnit": "count"
     }

@@ -1,0 +1,16 @@
+{
+  "id": "01439a65-8185-457c-8b22-cfaf56cfed4f",
+  "name": "Event #1",
+  "index": 0,
+  "event": {
+    "eventId": "onClick",
+    "message": "Hello world!",
+    "actionId": "run-query",
+    "disabled": false,
+    "alertType": "info",
+    "component": "button1"
+  },
+  "sourceId": "d1599989-2d22-4f64-b2c6-65d6b001ed7c",
+  "target": "component",
+  "appVersionId": "a7cfb8c8-d7bc-4235-827e-a61d065cbbc6"
+}

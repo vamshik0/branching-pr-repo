@@ -13,11 +13,16 @@
           "nodeType": "start"
         },
         "position": {
-          "x": 0,
+          "x": -96,
           "y": 200
         },
         "width": 206,
-        "height": 41
+        "height": 43,
+        "selected": true,
+        "positionAbsolute": {
+          "x": -96,
+          "y": 200
+        }
       },
       {
         "id": "f8421a64-d884-496e-85a6-4db048f3653a",
@@ -143,12 +148,12 @@
     ],
     "queries": [
       {
-        "idOnDefinition": "4be9f38b-72d1-41d5-9a38-858f99cd48d3",
-        "id": "af10b18a-43ff-451d-9343-fee49769c5bc"
-      },
-      {
         "idOnDefinition": "44e482be-19da-45b6-92f9-b325f7aa7140",
         "id": "3bba77fb-82cd-49d1-916d-c73ec6c7bc68"
+      },
+      {
+        "idOnDefinition": "4be9f38b-72d1-41d5-9a38-858f99cd48d3",
+        "id": "af10b18a-43ff-451d-9343-fee49769c5bc"
       }
     ],
     "webhookParams": [],
@@ -175,10 +180,17 @@
     "backgroundFxQuery": "",
     "appMode": "light"
   },
-  "pageSettings": null,
+  "pageSettings": {
+    "properties": {
+      "disableMenu": {
+        "value": "{{false}}",
+        "fxActive": false
+      }
+    }
+  },
   "showViewerNavigation": true,
   "homePageId": "201ad4c2-01a2-4aa4-973a-194b11893cf5",
-  "versionType": "version",
+  "versionType": "branch",
   "appId": "aaa07ab2-992b-46a9-9dd7-d94e608c96fa",
   "promotedFrom": null,
   "status": "DRAFT",
@@ -186,7 +198,7 @@
   "publishedAt": null,
   "releasedAt": null,
   "isStub": false,
+  "committedFingerprint": "f4:ec1e9024b5fa68fa289d80bf0ab23a3cc3b19b556b13b5a0fbf18e768b9de276",
   "sourceTag": null,
-  "workflowEnabled": false,
-  "isSynced": false
+  "workflowEnabled": false
 }

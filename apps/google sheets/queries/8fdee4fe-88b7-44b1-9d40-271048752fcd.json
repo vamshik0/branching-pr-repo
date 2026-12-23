@@ -1,0 +1,17 @@
+{
+  "id": "8fdee4fe-88b7-44b1-9d40-271048752fcd",
+  "name": "googlesheetsv21",
+  "options": {
+    "operation": "read",
+    "majorDimension": "ROWS",
+    "valueRenderOption": "FORMATTED_VALUE",
+    "dateTimeRenderOption": "SERIAL_NUMBER",
+    "ValueInputOption": "RAW",
+    "transformationLanguage": "javascript",
+    "enableTransformation": false
+  },
+  "dataSourceId": "8bb2d1f3-8e75-4d90-9b07-630817156273",
+  "appVersionId": "90696190-c8ee-4635-a929-cd316e467909",
+  "kind": "googlesheetsv2",
+  "dataSourceType": "default"
+}

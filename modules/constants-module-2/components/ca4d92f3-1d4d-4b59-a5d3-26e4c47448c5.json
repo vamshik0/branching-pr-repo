@@ -34,6 +34,9 @@
     },
     "showClearBtn": {
       "value": "{{false}}"
+    },
+    "legacyInputSize": {
+      "value": "{{true}}"
     }
   },
   "general": {},
@@ -99,11 +102,7 @@
       "value": "ofComponent"
     }
   },
-  "generalStyles": {
-    "boxShadow": {
-      "value": "0px 0px 0px 0px #00000040"
-    }
-  },
+  "generalStyles": {},
   "displayPreferences": {
     "showOnDesktop": {
       "value": "{{true}}"
@@ -139,6 +138,8 @@
       "height": 40,
       "widthPx": null,
       "fillWidth": null,
+      "grow": null,
+      "minWidthPx": null,
       "componentId": "ca4d92f3-1d4d-4b59-a5d3-26e4c47448c5",
       "dimensionUnit": "count"
     },
@@ -151,6 +152,8 @@
       "height": 40,
       "widthPx": null,
       "fillWidth": null,
+      "grow": null,
+      "minWidthPx": null,
       "componentId": "ca4d92f3-1d4d-4b59-a5d3-26e4c47448c5",
       "dimensionUnit": "count"
     }

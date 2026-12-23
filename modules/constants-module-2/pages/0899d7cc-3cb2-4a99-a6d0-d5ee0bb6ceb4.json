@@ -3,8 +3,8 @@
   "name": "Home",
   "handle": "home",
   "index": 1,
-  "disabled": null,
-  "hidden": null,
+  "disabled": false,
+  "hidden": false,
   "icon": null,
   "autoComputeLayout": true,
   "appVersionId": "adf46eb9-f68a-458c-9d5d-a99af259540a",
@@ -28,6 +28,8 @@
     "showOnDesktop": false,
     "backgroundColor": "var(--cc-surface1-surface)"
   },
+  "variables": null,
   "appId": "",
-  "targetCorelationId": null
+  "targetCorelationId": null,
+  "groupByFolder": false
 }

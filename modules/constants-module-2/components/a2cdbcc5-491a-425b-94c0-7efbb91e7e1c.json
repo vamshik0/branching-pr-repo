@@ -15,13 +15,13 @@
       "value": "{{true}}"
     }
   },
-  "general": null,
+  "general": {},
   "styles": {
     "backgroundColor": {
       "value": "#fff"
     }
   },
-  "generalStyles": null,
+  "generalStyles": {},
   "displayPreferences": {
     "showOnDesktop": {
       "value": "{{true}}"
@@ -30,7 +30,7 @@
       "value": "{{true}}"
     }
   },
-  "validation": null,
+  "validation": {},
   "layouts": [
     {
       "id": "c388ead4-9327-4b9c-ba29-e440ba9711b9",
@@ -41,6 +41,8 @@
       "height": 400,
       "widthPx": null,
       "fillWidth": null,
+      "grow": null,
+      "minWidthPx": null,
       "componentId": "a2cdbcc5-491a-425b-94c0-7efbb91e7e1c",
       "dimensionUnit": "count"
     },
@@ -53,6 +55,8 @@
       "height": 400,
       "widthPx": null,
       "fillWidth": null,
+      "grow": null,
+      "minWidthPx": null,
       "componentId": "a2cdbcc5-491a-425b-94c0-7efbb91e7e1c",
       "dimensionUnit": "count"
     }

@@ -1,0 +1,34 @@
+{
+  "id": "bc28f013-2ff3-44e9-815c-c67e1fe62a0e",
+  "definition": null,
+  "globalSettings": {
+    "appInMaintenance": false,
+    "canvasMaxWidth": 100,
+    "canvasMaxWidthType": "%",
+    "canvasMaxHeight": 2400,
+    "canvasBackgroundColor": "var(--cc-appBackground-surface)",
+    "backgroundFxQuery": "",
+    "appMode": "light"
+  },
+  "pageSettings": {
+    "properties": {
+      "disableMenu": {
+        "value": "{{false}}",
+        "fxActive": false
+      }
+    }
+  },
+  "showViewerNavigation": true,
+  "homePageId": "f6d2c01d-2fd6-47e0-ba19-f68113c7fdac",
+  "versionType": "branch",
+  "appId": "bc28f013-2ff3-44e9-815c-c67e1fe62a0e",
+  "promotedFrom": null,
+  "status": "DRAFT",
+  "description": null,
+  "publishedAt": null,
+  "releasedAt": null,
+  "isStub": false,
+  "committedFingerprint": "f4:6bc9b2e47a962985b6dcf8d2fcf4dd0f0c7a3caf88acbceabcfeadb4420c12f9",
+  "sourceTag": null,
+  "workflowEnabled": false
+}

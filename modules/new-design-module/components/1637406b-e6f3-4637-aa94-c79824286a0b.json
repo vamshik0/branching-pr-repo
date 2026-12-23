@@ -1,0 +1,64 @@
+{
+  "id": "1637406b-e6f3-4637-aa94-c79824286a0b",
+  "name": "ModuleContainer",
+  "type": "ModuleContainer",
+  "pageId": "955859e1-8e99-409a-8de4-6ab8a9a78374",
+  "parent": null,
+  "properties": {
+    "inputItems": {
+      "value": []
+    },
+    "outputItems": {
+      "value": []
+    },
+    "visibility": {
+      "value": "{{true}}"
+    }
+  },
+  "general": {},
+  "styles": {
+    "backgroundColor": {
+      "value": "#fff"
+    }
+  },
+  "generalStyles": {},
+  "displayPreferences": {
+    "showOnDesktop": {
+      "value": "{{true}}"
+    },
+    "showOnMobile": {
+      "value": "{{true}}"
+    }
+  },
+  "validation": {},
+  "layouts": [
+    {
+      "id": "0f371c63-ae1a-46a8-8be1-d15bc77475fc",
+      "type": "desktop",
+      "top": 50,
+      "left": 3,
+      "width": 38,
+      "height": 540,
+      "widthPx": null,
+      "fillWidth": null,
+      "grow": null,
+      "minWidthPx": null,
+      "componentId": "1637406b-e6f3-4637-aa94-c79824286a0b",
+      "dimensionUnit": "count"
+    },
+    {
+      "id": "8f13b706-949b-45ab-8779-c5c354a0f6f2",
+      "type": "mobile",
+      "top": 50,
+      "left": 3,
+      "width": 38,
+      "height": 540,
+      "widthPx": null,
+      "fillWidth": null,
+      "grow": null,
+      "minWidthPx": null,
+      "componentId": "1637406b-e6f3-4637-aa94-c79824286a0b",
+      "dimensionUnit": "count"
+    }
+  ]
+}

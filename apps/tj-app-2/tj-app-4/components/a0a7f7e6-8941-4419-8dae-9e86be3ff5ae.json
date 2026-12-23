@@ -74,6 +74,8 @@
       "height": 450,
       "widthPx": null,
       "fillWidth": null,
+      "grow": null,
+      "minWidthPx": null,
       "componentId": "a0a7f7e6-8941-4419-8dae-9e86be3ff5ae",
       "dimensionUnit": "count"
     },
@@ -86,6 +88,8 @@
       "height": 450,
       "widthPx": null,
       "fillWidth": null,
+      "grow": null,
+      "minWidthPx": null,
       "componentId": "a0a7f7e6-8941-4419-8dae-9e86be3ff5ae",
       "dimensionUnit": "count"
     }

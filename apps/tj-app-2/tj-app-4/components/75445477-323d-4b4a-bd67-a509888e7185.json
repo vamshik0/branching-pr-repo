@@ -18,7 +18,7 @@
       "value": "33d869a2-3274-4f9c-a312-504a5fa8933c"
     },
     "moduleVersionId": {
-      "value": "6bfb1c8d-b151-4e29-9ad8-2fbdd44e3c85",
+      "value": "2b682f82-20e6-494a-9fe7-6b2ca3db2c43",
       "versionName": "v3"
     }
   },
@@ -58,6 +58,8 @@
       "height": 460,
       "widthPx": null,
       "fillWidth": null,
+      "grow": null,
+      "minWidthPx": null,
       "componentId": "75445477-323d-4b4a-bd67-a509888e7185",
       "dimensionUnit": "count"
     },
@@ -70,6 +72,8 @@
       "height": 400,
       "widthPx": null,
       "fillWidth": null,
+      "grow": null,
+      "minWidthPx": null,
       "componentId": "75445477-323d-4b4a-bd67-a509888e7185",
       "dimensionUnit": "count"
     }

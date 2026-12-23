@@ -1,0 +1,14 @@
+{
+  "id": "9140df16-c28d-4b3f-ad34-8ae16590b466",
+  "name": "Event #1",
+  "index": 0,
+  "event": {
+    "eventId": "onDataQuerySuccess",
+    "message": "MongoDB success",
+    "actionId": "show-alert",
+    "alertType": "success"
+  },
+  "sourceId": "cbc31b15-78d9-403b-a121-ee1cc23f320c",
+  "target": "data_query",
+  "appVersionId": "387788cb-a9ff-4574-bff8-156b22eda5ff"
+}
