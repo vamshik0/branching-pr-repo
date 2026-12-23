@@ -1,0 +1,24 @@
+{
+  "id": "80646d17-8cee-4e61-9172-9bd9496f6955",
+  "table_name": "prt_j6_my0e8jb4",
+  "schema": {
+    "columns": [
+      {
+        "column_name": "id",
+        "data_type": "integer",
+        "column_default": null,
+        "character_maximum_length": null,
+        "numeric_precision": 32,
+        "constraints_type": {
+          "is_not_null": true,
+          "is_primary_key": true,
+          "is_unique": false
+        },
+        "keytype": "PRIMARY KEY",
+        "column_id": "888c22d0-ccf3-4a48-9b9b-c4a5525b184d",
+        "configurations": {}
+      }
+    ],
+    "foreign_keys": []
+  }
+}
