@@ -2,9 +2,7 @@
   "id": "e37fab82-c3a3-4baf-b1d3-730861e51139",
   "kind": "restapi",
   "options": {
-    "development": {
-      "url": "http://prt_j3_my0e2a1x-dev.example.com"
-    },
+    "development": {},
     "production": {
       "url": "http://prt_j3_my0e2a1x-prod.example.com"
     },
