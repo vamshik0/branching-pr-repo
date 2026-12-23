@@ -1,0 +1,14 @@
+{
+  "id": "04b10e0b-c5a7-4fdc-983b-52ce742eea56",
+  "name": "Event #1",
+  "index": 0,
+  "event": {
+    "eventId": "onDataQuerySuccess",
+    "message": "Workflow success",
+    "actionId": "show-alert",
+    "alertType": "success"
+  },
+  "sourceId": "b02bbbed-6ed6-4374-8bd4-3146a7670e9a",
+  "target": "data_query",
+  "appVersionId": "8ae087dd-2458-4208-8e94-bbaed0217a18"
+}

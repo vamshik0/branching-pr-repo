@@ -1,0 +1,14 @@
+{
+  "id": "2031f95e-3ab0-470b-a4f4-3fd8deeeabe8",
+  "name": "Event #1 copy",
+  "index": 1,
+  "event": {
+    "eventId": "onDataQueryFailure",
+    "message": "Workflow failure",
+    "actionId": "show-alert",
+    "alertType": "error"
+  },
+  "sourceId": "b02bbbed-6ed6-4374-8bd4-3146a7670e9a",
+  "target": "data_query",
+  "appVersionId": "8ae087dd-2458-4208-8e94-bbaed0217a18"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2f540b62-d45a-4d06-82d1-ec69e82fdd94",
+  "name": "Event #1",
+  "index": 0,
+  "event": {
+    "eventId": "onClick",
+    "message": "Hello world!",
+    "queryId": "b02bbbed-6ed6-4374-8bd4-3146a7670e9a",
+    "actionId": "run-query",
+    "alertType": "info",
+    "component": "button1",
+    "queryName": "workflows1",
+    "parameters": {}
+  },
+  "sourceId": "b54ca1c3-26fe-4524-abb3-7ef5ecc71fcf",
+  "target": "component",
+  "appVersionId": "8ae087dd-2458-4208-8e94-bbaed0217a18"
+}
