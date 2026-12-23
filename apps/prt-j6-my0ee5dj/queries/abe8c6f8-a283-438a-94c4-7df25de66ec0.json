@@ -1,0 +1,13 @@
+{
+  "id": "abe8c6f8-a283-438a-94c4-7df25de66ec0",
+  "name": "rows",
+  "options": {
+    "operation": "list_rows",
+    "table_id": "6166c905-c56f-4b6b-8c63-2fc9dc45f3e0",
+    "list_rows": {}
+  },
+  "dataSourceId": "d925173d-feb5-4db9-bfec-533b7d7f0be6",
+  "appVersionId": "65e3c7d8-f7ec-4f07-9e42-a04184cebf80",
+  "kind": "tooljetdb",
+  "dataSourceType": "static"
+}
