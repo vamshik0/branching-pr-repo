@@ -28,6 +28,7 @@
   "publishedAt": null,
   "releasedAt": null,
   "isStub": false,
+  "committedFingerprint": "f4:dfd944b9b70caa27a7912c146a4ca52c5d2d29e3a4016274b6035a08c174ab39",
   "sourceTag": null,
-  "isSynced": true
+  "workflowEnabled": false
 }
