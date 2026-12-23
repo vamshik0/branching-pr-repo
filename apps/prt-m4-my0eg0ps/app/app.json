@@ -1,0 +1,13 @@
+{
+  "id": "97723607-6b1f-4f0b-a990-12dbbc50194e",
+  "type": "front-end",
+  "slug": "2ff5f1e9-3967-432a-9964-633711992557",
+  "isPublic": false,
+  "isMaintenanceOn": false,
+  "__loaded": true,
+  "aiGenerationMetadata": null,
+  "appBuilderMode": "visual",
+  "buildMode": "visual",
+  "icon": null,
+  "tooljetVersion": "4.0.15-ee-lts"
+}
