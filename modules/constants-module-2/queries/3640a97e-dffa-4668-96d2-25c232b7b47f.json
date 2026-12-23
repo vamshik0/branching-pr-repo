@@ -13,7 +13,7 @@
     "headers": [
       [
         "{{secrets.headerKey}}",
-        "{{secrets.customHeaderValue}}"
+        "{{secrets.headerValue}}"
       ],
       [
         "",

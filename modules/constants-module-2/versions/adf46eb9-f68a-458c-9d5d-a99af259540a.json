@@ -10,10 +10,17 @@
     "backgroundFxQuery": "",
     "appMode": "light"
   },
-  "pageSettings": null,
+  "pageSettings": {
+    "properties": {
+      "disableMenu": {
+        "value": "{{true}}",
+        "fxActive": false
+      }
+    }
+  },
   "showViewerNavigation": false,
   "homePageId": "0899d7cc-3cb2-4a99-a6d0-d5ee0bb6ceb4",
-  "versionType": "version",
+  "versionType": "branch",
   "appId": "adf46eb9-f68a-458c-9d5d-a99af259540a",
   "promotedFrom": null,
   "status": "DRAFT",
@@ -21,6 +28,7 @@
   "publishedAt": null,
   "releasedAt": null,
   "isStub": false,
+  "committedFingerprint": "f4:75c1b1a3bda121157c278b45ce23987f1865eb1e8e0b85f34270e0bfa1b86f98",
   "sourceTag": null,
-  "isSynced": false
+  "workflowEnabled": false
 }
