@@ -28,6 +28,8 @@
     "showOnDesktop": false,
     "backgroundColor": "var(--cc-surface1-surface)"
   },
+  "variables": null,
   "appId": "",
-  "targetCorelationId": null
+  "targetCorelationId": null,
+  "groupByFolder": false
 }
