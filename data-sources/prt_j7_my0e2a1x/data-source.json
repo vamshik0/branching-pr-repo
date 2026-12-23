@@ -1,0 +1,16 @@
+{
+  "id": "c99d6660-b203-4810-b9dc-65e77d7195f8",
+  "kind": "restapi",
+  "options": {
+    "development": {
+      "url": "http://prt_j7_my0e2a1x-dev.example.com"
+    },
+    "production": {
+      "url": "http://prt_j7_my0e2a1x-prod.example.com"
+    },
+    "staging": {
+      "url": "http://prt_j7_my0e2a1x-stg.example.com"
+    }
+  },
+  "type": "default"
+}
