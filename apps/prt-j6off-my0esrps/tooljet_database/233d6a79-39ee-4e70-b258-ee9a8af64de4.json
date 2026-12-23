@@ -1,0 +1,24 @@
+{
+  "id": "233d6a79-39ee-4e70-b258-ee9a8af64de4",
+  "table_name": "prt_j6off_my0esrps",
+  "schema": {
+    "columns": [
+      {
+        "column_name": "id",
+        "data_type": "integer",
+        "column_default": null,
+        "character_maximum_length": null,
+        "numeric_precision": 32,
+        "constraints_type": {
+          "is_not_null": true,
+          "is_primary_key": true,
+          "is_unique": false
+        },
+        "keytype": "PRIMARY KEY",
+        "column_id": "835a9972-89b5-4c32-a9bb-af70f7510760",
+        "configurations": {}
+      }
+    ],
+    "foreign_keys": []
+  }
+}
