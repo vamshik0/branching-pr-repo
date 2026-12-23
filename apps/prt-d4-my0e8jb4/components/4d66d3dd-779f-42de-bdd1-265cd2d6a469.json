@@ -1,0 +1,47 @@
+{
+  "id": "4d66d3dd-779f-42de-bdd1-265cd2d6a469",
+  "name": "from git",
+  "type": "Text",
+  "pageId": "d782b76d-e98a-4fdf-86ee-4fa1eb6e7f54",
+  "parent": null,
+  "properties": {
+    "text": {
+      "value": "from git"
+    }
+  },
+  "general": null,
+  "styles": {},
+  "generalStyles": null,
+  "displayPreferences": null,
+  "validation": {},
+  "layouts": [
+    {
+      "id": "c4ec9649-2399-4dff-827d-e95e36278fcd",
+      "type": "desktop",
+      "top": 90,
+      "left": 9,
+      "width": 6,
+      "height": 40,
+      "widthPx": null,
+      "fillWidth": null,
+      "grow": null,
+      "minWidthPx": null,
+      "componentId": "4d66d3dd-779f-42de-bdd1-265cd2d6a469",
+      "dimensionUnit": "count"
+    },
+    {
+      "id": "89527640-3de1-4ce0-af32-6a684c576eb0",
+      "type": "mobile",
+      "top": 90,
+      "left": 9,
+      "width": 6,
+      "height": 40,
+      "widthPx": null,
+      "fillWidth": null,
+      "grow": null,
+      "minWidthPx": null,
+      "componentId": "4d66d3dd-779f-42de-bdd1-265cd2d6a469",
+      "dimensionUnit": "count"
+    }
+  ]
+}
