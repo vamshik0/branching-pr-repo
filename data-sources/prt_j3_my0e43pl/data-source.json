@@ -2,14 +2,12 @@
   "id": "5b0ff166-554f-4632-b4ea-c0c44715ebcf",
   "kind": "restapi",
   "options": {
-    "development": {
-      "url": "http://prt_j3_my0e43pl-dev.example.com"
-    },
+    "development": {},
     "production": {
       "url": "http://prt_j3_my0e43pl-prod.example.com"
     },
     "staging": {
-      "url": "http://prt_j3_my0e43pl-stg.example.com"
+      "url": "http://changed-stg.example.com"
     }
   },
   "type": "default"
