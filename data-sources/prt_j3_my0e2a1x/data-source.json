@@ -5,12 +5,8 @@
     "development": {
       "url": "http://prt_j3_my0e2a1x-dev.example.com"
     },
-    "production": {
-      "url": "http://prt_j3_my0e2a1x-prod.example.com"
-    },
-    "staging": {
-      "url": "http://prt_j3_my0e2a1x-stg.example.com"
-    }
+    "production": {},
+    "staging": {}
   },
   "type": "default"
 }
