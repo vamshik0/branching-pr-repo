@@ -16,6 +16,8 @@
   "type": "default",
   "pageHeader": null,
   "pageFooter": null,
+  "variables": null,
   "appId": "4f6fbece-52ce-47b7-85dd-d5a3f94abcb6",
-  "targetCorelationId": null
+  "targetCorelationId": null,
+  "groupByFolder": false
 }

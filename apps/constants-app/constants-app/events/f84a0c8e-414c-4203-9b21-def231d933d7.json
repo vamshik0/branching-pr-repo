@@ -1,0 +1,14 @@
+{
+  "id": "f84a0c8e-414c-4203-9b21-def231d933d7",
+  "name": "Event #1 copy",
+  "index": 1,
+  "event": {
+    "eventId": "onDataQueryFailure",
+    "message": "MongoDB failed",
+    "actionId": "show-alert",
+    "alertType": "error"
+  },
+  "sourceId": "cbc31b15-78d9-403b-a121-ee1cc23f320c",
+  "target": "data_query",
+  "appVersionId": "387788cb-a9ff-4574-bff8-156b22eda5ff"
+}
